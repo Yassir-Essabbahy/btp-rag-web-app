@@ -1,14 +1,12 @@
-# BTP AI — Intelligent Construction Data & Regulatory RAG Assistant
+# BTP AI | Construction Document Assistant
 
-[![Python Version](https://img.shields.io/badge/Python-3.11+-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
-[![Flask](https://img.shields.io/badge/Flask-2.0+-000000?style=for-the-badge&logo=flask&logoColor=white)](https://flask.palletsprojects.com/)
-[![Vector Store](https://img.shields.io/badge/Pinecone-Serverless-000000?style=for-the-badge&logo=pinecone&logoColor=white)](https://www.pinecone.io/)
-[![LLM Engine](https://img.shields.io/badge/Groq-Llama%203.3-F55036?style=for-the-badge)](https://groq.com/)
-[![License](https://img.shields.io/badge/License-MIT-blue?style=for-the-badge)](LICENSE)
+A RAG prototype for searching and answering questions about construction documents.
 
-An enterprise Retrieval-Augmented Generation (RAG) platform tailored for civil engineering and construction firms (BTP — *Bâtiment et Travaux Publics*). Ingests complex architectural specifications (CCTP), technical standards (DTU, NF/EN/ISO), site inspection logs, and project correspondence, answering engineering queries with zero hallucinations and strict source citations.
+- Document ingestion, retrieval and cited answers
+- Flask dashboard, Pinecone and LLM integration
 
----
+<details>
+<summary>Technical documentation</summary>
 
 ## 📌 Overview & Industry Challenge
 
@@ -185,7 +183,9 @@ Open your browser at `http://127.0.0.1:5000` to access the interactive dashboard
 
 **Yassir ESSABAHY**  
 * Solo Game Developer & Technical Artist  
-* Portfolio: [yessirdev.vercel.app](https://yessirdev.vercel.app)  
+* Portfolio: [yassir-essabbahy.cv](https://yassir-essabbahy.cv)  
 * LinkedIn: [linkedin.com/in/yessir001](https://www.linkedin.com/in/yessir001/)  
 * Instagram: [@thats_yessir](https://www.instagram.com/thats_yessir)  
 * Email: [moroccoyassir@gmail.com](mailto:moroccoyassir@gmail.com)
+
+</details>
